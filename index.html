@@ -1,0 +1,796 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ZAKK</title>
+<meta name="description" content="ZAKK s.r.o., Prague: we build, secure and maintain Craft CMS and WordPress websites, apps and data integrations for pharmacy, medical and lottery clients.">
+<link rel="canonical" href="https://www.zakk.cz/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ZAKK">
+<meta property="og:title" content="ZAKK — Craft CMS and WordPress development and security, Prague">
+<meta property="og:description" content="ZAKK s.r.o., Prague: we build, secure and maintain Craft CMS and WordPress websites, apps and data integrations for pharmacy, medical and lottery clients.">
+<meta property="og:url" content="https://www.zakk.cz/">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://www.zakk.cz/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ZAKK: We build websites and apps, and keep them safe. Craft CMS and WordPress development and security, Prague.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://www.zakk.cz/og-image.png">
+<meta name="author" content="ZAKK s.r.o.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://www.zakk.cz/#organization",
+      "name": "ZAKK",
+      "legalName": "ZAKK s.r.o.",
+      "url": "https://www.zakk.cz/",
+      "email": "info@zakk.cz",
+      "description": "ZAKK s.r.o., Prague: we build, secure and maintain Craft CMS and WordPress websites, apps and data integrations for pharmacy, medical and lottery clients.",
+      "foundingDate": "2014-02-26",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "IČO",
+        "value": "02708728"
+      },
+      "vatID": "CZ02708728",
+      "duns": "361527188",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Plavecká 405/2",
+        "postalCode": "128 00",
+        "addressLocality": "Praha 2 – Nové Město",
+        "addressCountry": "CZ"
+      },
+      "areaServed": [
+        { "@type": "Continent", "name": "Europe" },
+        { "@type": "Place", "name": "European Union" }
+      ],
+      "knowsAbout": [
+        "Craft CMS",
+        "WordPress",
+        "Website security",
+        "CMS maintenance",
+        "Laravel",
+        "Vue.js",
+        "Nuxt",
+        "Data integrations",
+        "Marketing web apps and competitions"
+      ],
+      "brand": {
+        "@type": "Brand",
+        "name": "Imagelance",
+        "url": "https://www.imagelance.com"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/company/zakk-sro/"
+      ],
+      "logo": "https://www.zakk.cz/og-image.png"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.zakk.cz/#website",
+      "url": "https://www.zakk.cz/",
+      "name": "ZAKK",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://www.zakk.cz/#organization"
+      },
+      "creator": {
+        "@id": "https://www.zakk.cz/#organization"
+      },
+      "copyrightHolder": {
+        "@id": "https://www.zakk.cz/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.zakk.cz/#webpage",
+      "url": "https://www.zakk.cz/",
+      "name": "ZAKK — Craft CMS and WordPress development and security, Prague",
+      "description": "ZAKK s.r.o., Prague: we build, secure and maintain Craft CMS and WordPress websites, apps and data integrations for pharmacy, medical and lottery clients.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.zakk.cz/#website"
+      },
+      "about": {
+        "@id": "https://www.zakk.cz/#organization"
+      },
+      "author": {
+        "@id": "https://www.zakk.cz/#organization"
+      },
+      "creator": {
+        "@id": "https://www.zakk.cz/#organization"
+      },
+      "publisher": {
+        "@id": "https://www.zakk.cz/#organization"
+      },
+      "copyrightHolder": {
+        "@id": "https://www.zakk.cz/#organization"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://www.zakk.cz/og-image.png",
+        "width": 1200,
+        "height": 630
+      }
+    }
+  ]
+}
+</script>
+<link rel="preload" href="fonts/JetBrainsMono-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+  /* JetBrains Mono 2.304, self-hosted: JetBrains' own web fonts, unmodified
+     (SIL Open Font License, see fonts/OFL.txt). A browser downloads only the weights a page uses. */
+  @font-face { font-family: "JetBrains Mono"; src: url("fonts/JetBrainsMono-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+  @font-face { font-family: "JetBrains Mono"; src: url("fonts/JetBrainsMono-Medium.woff2") format("woff2"); font-weight: 500; font-style: normal; font-display: swap; }
+  @font-face { font-family: "JetBrains Mono"; src: url("fonts/JetBrainsMono-SemiBold.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: swap; }
+  @font-face { font-family: "JetBrains Mono"; src: url("fonts/JetBrainsMono-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+  @font-face { font-family: "JetBrains Mono"; src: url("fonts/JetBrainsMono-ExtraBold.woff2") format("woff2"); font-weight: 800; font-style: normal; font-display: swap; }
+  @font-face { font-family: "JetBrains Mono"; src: url("fonts/JetBrainsMono-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+  @font-face { font-family: "JetBrains Mono"; src: url("fonts/JetBrainsMono-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
+  /* One fixed palette: off-white paper, black and dark-grey ink */
+  :root,
+  :root[data-theme="light"],
+  :root[data-theme="dark"] {
+    --bg: #f3f3f0;
+    --ink: #121212;
+    --ink-2: #3d3d3d;
+    --muted: #747471;
+    --rule: #d5d5d0;
+    color-scheme: light;
+  }
+  :root {
+    box-sizing: border-box;
+    padding-top: env(safe-area-inset-top, 0px);
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+  html { scroll-padding-top: env(safe-area-inset-top, 0px); scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  *, *::before, *::after { box-sizing: inherit; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 16px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; }
+  a:focus-visible, button:focus-visible, [tabindex]:focus-visible {
+    outline: 2px solid var(--ink);
+    outline-offset: 4px;
+  }
+  .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .pad { padding-left: clamp(1rem, 3vw, 2.5rem); padding-right: clamp(1rem, 3vw, 2.5rem); }
+  .wrap { max-width: 1456px; margin: 0 auto; }
+
+  /* Header */
+  .bar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-top: 1.25rem; padding-bottom: 1.25rem; }
+  .logo { font-weight: 800; font-size: 1.1rem; text-decoration: none; letter-spacing: 0.02em; }
+  .bar nav { display: flex; align-items: center; gap: clamp(1rem, 3vw, 2rem); font-size: 0.9rem; }
+  .bar nav a { text-decoration: none; color: var(--muted); transition: color 0.25s ease, background-color 0.25s ease; }
+  .bar nav a:hover, .bar nav a:focus-visible { color: #331ad0; }
+  .bar .cta { color: var(--bg); background: var(--ink); padding: 0.4rem 0.9rem; border-radius: 2px; }
+  .bar .cta:hover, .bar .cta:focus-visible { color: var(--bg); background: #331ad0; }
+
+  /* Sections */
+  .section { border-top: 1px solid var(--rule); padding-top: clamp(4rem, 9vw, 7rem); padding-bottom: clamp(4rem, 9vw, 7rem); }
+  .eyebrow { font-size: 0.8rem; font-weight: 500; letter-spacing: 0.2em; text-transform: uppercase; color: var(--muted); margin: 0 0 1.25rem; }
+  .section h2, .section h1.slogan {
+    font-size: clamp(2rem, 4.6vw, 3.6rem);
+    font-weight: 700;
+    line-height: 1.08;
+    letter-spacing: -0.02em;
+    margin: clamp(3rem, 6vw, 4.5rem) 0 clamp(1.25rem, 2.5vw, 1.75rem);
+    max-width: 20ch;
+    text-wrap: balance;
+    word-spacing: -0.4ch;   /* a mono space is 1ch wide; this leaves 60% */
+    color: #331ad0;
+  }
+  .section .wrap > h2:first-child,
+  .eyebrow + h2 { margin-top: 0; }
+  .hero-text > h2:first-child, .hero-text > h1:first-child { margin-top: 0; }
+  .group > h2:first-child { margin-top: 0; }
+  .intro { color: var(--ink-2); max-width: 62ch; margin: 1.5rem 0 0; }
+
+  /* Hero: text left, illustration right */
+  .hero-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+    gap: clamp(2rem, 5vw, 5rem);
+    align-items: center;
+  }
+  .hero-art { margin: 0; opacity: 0.3; transition: opacity 0.4s ease; }
+  .hero-art:hover { opacity: 1; }
+  .hero-art svg { display: block; width: 100%; height: auto; }
+  .hero-art .ha-dot { fill: var(--rule); }
+  .hero-art .ha-line { fill: none; stroke: var(--ink); stroke-width: 2; }
+  .hero-art .ha-paper { fill: var(--bg); }
+  .hero-art .ha-thin { stroke-width: 1.5; }
+  .hero-art .ha-dash { stroke-dasharray: 4 7; stroke-width: 1.5; }
+  .hero-art .ha-ink { fill: var(--ink); }
+  .hero-art .ha-g1 { fill: var(--rule); }
+  .hero-art .ha-g2 { fill: color-mix(in srgb, var(--ink) 30%, var(--bg)); }
+  .hero-art .ha-accent { fill: #331ad0; }
+  @media (max-width: 900px) {
+    .hero-grid { grid-template-columns: 1fr; }
+    .hero-art { max-width: 560px; order: -1; }   /* graphic first, title below */
+  }
+
+  .group { margin-top: clamp(3.5rem, 7vw, 5.5rem); }
+  .group-head {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+    gap: 1rem 3rem;
+    border-top: 2px solid var(--ink);
+    padding-top: 1.25rem;
+    margin-bottom: 2rem;
+  }
+  .group-head h3 { margin: 0; font-size: clamp(1.4rem, 2.4vw, 1.9rem); font-weight: 800; line-height: 1.15; }
+  .group-head h3 em { font-weight: 200; }
+  .group-head p { margin: 0; color: var(--ink-2); max-width: 62ch; }
+
+  .cols {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    border-left: 1px solid var(--rule);
+  }
+  .col {
+    border-right: 1px solid var(--rule);
+    border-top: 1px solid var(--rule);
+    border-bottom: 1px solid var(--rule);
+    margin-bottom: -1px;
+    padding: 1.5rem 1.5rem 1.75rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+  }
+  .col .num { font-size: 0.75rem; color: var(--muted); letter-spacing: 0.1em; }
+  .col h3, .col h4 { margin: 0; font-size: 1.1rem; font-weight: 700; line-height: 1.25; }
+  .col p { margin: 0; font-size: 0.9rem; color: var(--ink-2); }
+  .col ul { list-style: none; margin: 0.25rem 0 0; padding: 0; font-size: 0.82rem; color: var(--ink-2); display: grid; gap: 0.4rem; }
+  .col li { padding-left: 1.4ch; position: relative; }
+  .col li::before { content: "–"; position: absolute; left: 0; color: var(--muted); }
+  .col .for { margin-top: auto; padding-top: 0.75rem; font-size: 0.75rem; color: var(--muted); border-top: 1px dashed var(--rule); }
+
+  .strip {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+    gap: 0.5rem 3rem;
+    margin-top: 2rem;
+    font-size: 0.85rem;
+  }
+  .strip dt { font-weight: 700; }
+  .strip dd { margin: 0 0 0.75rem; color: var(--ink-2); }
+
+  .subhead {
+    display: flex; align-items: baseline; gap: 1rem;
+    font-size: 0.8rem; font-weight: 500; letter-spacing: 0.2em; text-transform: uppercase;
+    color: var(--muted); margin: clamp(2.5rem, 5vw, 3.5rem) 0 1.25rem;
+  }
+  .subhead::after { content: ""; flex: 1; border-top: 1px solid var(--rule); transform: translateY(-0.3em); }
+
+  .benefit h4 { font-size: clamp(1.2rem, 1.9vw, 1.45rem); font-weight: 800; }
+  .formula {
+    font-size: 0.8rem; color: var(--ink); background: color-mix(in srgb, var(--ink) 6%, var(--bg));
+    padding: 0.6rem 0.75rem; border-left: 2px solid var(--ink); line-height: 1.5;
+  }
+  .formula b { font-weight: 800; }
+
+  .role .who { font-size: 0.75rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--muted); }
+  .role .pain { font-style: italic; color: var(--muted); font-size: 0.85rem; }
+  .tags { display: flex; flex-wrap: wrap; gap: 0.35rem; margin-top: auto; padding-top: 0.75rem; }
+  .tags span {
+    font-size: 0.68rem; letter-spacing: 0.08em; text-transform: uppercase;
+    border: 1px solid var(--ink); padding: 0.1rem 0.45rem; border-radius: 2px;
+  }
+  .tags span.key { background: var(--ink); color: var(--bg); }
+
+  .models { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.5rem 2rem; font-size: 0.88rem; }
+  .models h4 { margin: 0 0 0.35rem; font-size: 1rem; font-weight: 700; }
+  .models p { margin: 0; color: var(--ink-2); }
+
+  .cta-block {
+    margin-top: clamp(2.5rem, 5vw, 3.5rem);
+    border: 2px solid var(--ink);
+    padding: clamp(1.5rem, 3vw, 2.25rem);
+    display: flex; flex-wrap: wrap; align-items: center; gap: 1.25rem 2rem;
+  }
+  /* Text keeps its natural width; the button sits centred in whatever space is left */
+  .cta-block .ask { flex: 0 1 auto; max-width: 100%; }
+  .cta-block > div { flex: 1 1 auto; display: flex; justify-content: center; }
+  /* Set by script once the button no longer fits beside the text */
+  .cta-block.stacked { flex-direction: column; text-align: center; }
+  .cta-block.stacked > div { flex: none; }
+  .cta-block .ask { margin: 0; font-size: clamp(1.25rem, 2.6vw, 1.8rem); font-weight: 800; line-height: 1.2; }
+  .cta-block .ask a { text-decoration: none; border-bottom: 2px solid var(--ink); }
+  .cta-block .ask small { display: block; font-size: 0.85rem; font-weight: 400; color: var(--ink-2); margin-top: 0.5rem; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 0.6ch; text-decoration: none; white-space: nowrap;
+    background: #331ad0; color: #ffffff; padding: 0.75rem 1.2rem; border-radius: 2px; font-weight: 600;
+  }
+  .btn { transition: box-shadow 0.25s ease, background-color 0.25s ease; }
+  .btn:hover, .btn:focus-visible {
+    background: #3d24e6;
+    box-shadow: 0 0 22px 4px rgba(51, 26, 208, 0.55);
+  }
+
+  @media (min-width: 900px) {
+    .cols { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .col.feature { grid-column: span 2; }
+    .col.row-start { grid-column: 1 / span 2; }   /* 04 opens the second row */
+    .col.row-start ~ .col { grid-column: span 2; }
+  }
+  .col.feature { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+  .col.feature p, .col.feature ul { color: color-mix(in srgb, var(--bg) 82%, var(--ink)); }
+  .col.feature .split p { color: #ffffff; }
+  .section .col.feature h3.card-title {
+    font-size: clamp(2rem, 4.6vw, 3.6rem); font-weight: 700; line-height: 1.08;
+    letter-spacing: -0.02em; word-spacing: -0.4ch; text-wrap: balance;
+    margin: 0 0 clamp(1.25rem, 2.5vw, 1.75rem); max-width: 20ch; color: #ffffff;
+  }   /* blue would not read on the black card */
+
+  /* Faint diagonal dashes over the black card */
+  .col.feature {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='22' height='22'%3E%3Cpath d='M-5.5 5.5L5.5 -5.5M0 22L22 0M16.5 27.5L27.5 16.5' stroke='white' stroke-opacity='0.08' stroke-width='1' stroke-dasharray='3 4'/%3E%3C/svg%3E");
+  }
+
+  /* Title typed out like a terminal, with a blinking cursor */
+  .tw { display: grid; }
+  /* The whole title is always laid out; untyped letters are only invisible,
+     so every word sits on its final line from the first keystroke. */
+  .tw-on .tw-rest { color: transparent; }
+  .tw-cursor { position: relative; }   /* empty inline: adds no width, no break point */
+  .tw-cursor::after {
+    content: "_"; position: absolute; left: 0; bottom: 0;
+    font-style: normal; animation: tw-blink 1s steps(1) infinite;
+  }
+  @keyframes tw-blink { 50% { opacity: 0; } }
+  @media (prefers-reduced-motion: reduce) { .tw-cursor { animation: none; } }
+  .col.feature .num, .col.feature li::before { color: color-mix(in srgb, var(--bg) 55%, var(--ink)); }
+  .col.feature h4 { font-size: clamp(1.25rem, 2vw, 1.5rem); font-weight: 800; }
+  .col.feature .split { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem 2rem; }
+
+  .industries { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 0; border-left: 1px solid var(--rule); margin-top: 0; }
+  .industry { border-right: 1px solid var(--rule); border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); margin-bottom: -1px; padding: 1.25rem 1.5rem; }
+  .industry b { display: block; font-size: 1.05rem; font-weight: 800; margin-bottom: 0.3rem; }
+  .industry.lead b { font-size: clamp(1.2rem, 2vw, 1.45rem); }
+  .industry span { font-size: 0.82rem; color: var(--ink-2); }
+  .industry.lead span { font-size: 0.9rem; max-width: 48ch; display: block; }
+  .section h2.stack-title {
+    font-size: clamp(1.1rem, 1.8vw, 1.4rem);
+    letter-spacing: 0;
+    text-align: center;
+    max-width: none;
+    margin-top: clamp(5rem, 10vw, 8rem);
+    padding-top: clamp(2.5rem, 5vw, 4rem);
+    border-top: 1px solid var(--rule);
+  }
+  .section h1.slogan { font-weight: 800; }
+  .section h2.il-title, .section h2.stack-title { color: var(--ink); }
+  .section h2.il-title { text-align: right; margin-left: auto; }
+
+  /* Tech stack marquee, styled after a full-bleed blue banner */
+  body { overflow-x: clip; }
+  .marquee {
+    background: #331ad0;
+    color: #ffffff;
+    overflow: hidden;
+    padding: clamp(1.4rem, 2.6vw, 2rem) 0;
+  }
+  .marquee-track { display: flex; width: max-content; animation: marquee 32s linear infinite; }
+  .marquee:hover .marquee-track { animation-play-state: paused; }
+  .marquee-list {
+    display: flex; align-items: center; flex: none;
+    gap: clamp(2.5rem, 5vw, 4.5rem);
+    padding: 0 clamp(1.25rem, 2.5vw, 2.25rem);
+    margin: 0; list-style: none;
+    font-size: clamp(1.1rem, 1.9vw, 1.55rem);
+    font-weight: 800;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+    white-space: nowrap;
+    line-height: 1;
+  }
+  .marquee-list .star { font-size: 1.45em; display: flex; }
+  @keyframes marquee { to { transform: translateX(-50%); } }
+  @media (prefers-reduced-motion: reduce) {
+    .marquee-track { animation: none; width: auto; }
+    .marquee-list { flex-wrap: wrap; justify-content: center; row-gap: 1rem; }
+    .marquee-list[aria-hidden="true"] { display: none; }
+  }
+  .section.after-marquee { border-top: 0; padding-top: 0; }
+  .after-marquee .group { margin-top: 0; }
+  .section.has-marquee { padding-bottom: clamp(1.5rem, 3vw, 2.25rem); }
+
+  /* Imagelance call-out, in Imagelance's own colors */
+  .il-bar { height: 10px; width: min(70%, 760px); border-radius: 0 999px 999px 0; background: linear-gradient(90deg, #d1f3f8, #b3ebf2); margin-bottom: 1.25rem; }
+  .il-block {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+    gap: 2rem 3rem;
+    align-items: center;
+    background: #ffffff;
+    border: 1px solid var(--rule);
+    border-radius: 14px;
+    padding: clamp(1.5rem, 3.5vw, 2.5rem);
+  }
+  .il-logo { height: 34px; width: auto; display: block; margin: 0.75rem 0 2rem; }
+  .il-copy p { margin: 0 0 1rem; color: var(--ink-2); max-width: 62ch; }
+  .il-copy ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.5rem; font-size: 0.88rem; color: var(--ink-2); }
+  .il-copy li { padding-left: 1.6ch; position: relative; }
+  .il-copy li::before { content: "→"; position: absolute; left: 0; color: #0844fc; }
+  .il-copy b { color: var(--ink); }
+  .il-cta { display: flex; flex-direction: column; align-items: flex-start; gap: 0.85rem; }
+  .il-btn {
+    display: inline-flex; align-items: center; gap: 0.5ch; white-space: nowrap; text-decoration: none;
+    background: var(--ink); color: #ffffff;
+    transition: background-color 0.35s ease;
+    font-family: Aptos, "Segoe UI", system-ui, -apple-system, Helvetica, Arial, sans-serif;
+    font-size: 1.05rem; font-weight: 700;
+    padding: 0.85rem 1.4rem; border-radius: 8px;
+  }
+  .il-btn:hover, .il-btn:focus-visible { background: #0844fc; }
+  .il-btn:focus-visible { outline: 2px solid #0844fc; outline-offset: 3px; }
+  .il-cta .il-btn { margin-bottom: 1rem; }
+  .il-sub { margin: 0; font-size: 0.85rem; color: var(--ink-2); }
+  .il-sub a { color: var(--ink); transition: color 0.35s ease; }
+  .il-sub a:hover, .il-sub a:focus-visible { color: #0844fc; }
+  @media (max-width: 820px) { .il-block { grid-template-columns: 1fr; } }
+
+  /* Company */
+  .company-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 2.5rem 2rem;
+    margin-top: clamp(2.5rem, 5vw, 3.5rem);
+    border-top: 2px solid var(--ink);
+    padding-top: 1.5rem;
+  }
+  .company-grid h3 { margin: 0 0 0.85rem; font-size: 0.8rem; font-weight: 500; letter-spacing: 0.2em; text-transform: uppercase; color: var(--muted); }
+  .company-grid dl { margin: 0; font-size: 0.9rem; }
+  .company-grid dt { color: var(--muted); font-size: 0.75rem; }
+  .company-grid dd { margin: 0 0 0.85rem; font-weight: 500; }
+  .company-grid a { transition: color 0.25s ease; }
+  .company-grid a:hover, .company-grid a:focus-visible { color: #331ad0; }
+  .company-grid a[href^="mailto:"] { color: #331ad0; }
+  .company-grid a[href^="mailto:"]:hover, .company-grid a[href^="mailto:"]:focus-visible { color: var(--ink); }
+  .company-grid address { font-style: normal; font-size: 0.9rem; font-weight: 500; line-height: 1.7; }
+  .big-mail { display: inline-block; font-size: clamp(1.4rem, 3vw, 2rem); font-weight: 700; text-decoration: none; border-bottom: 2px solid var(--ink); line-height: 1.2; }
+
+  footer { border-top: 1px solid var(--rule); padding-top: 1.5rem; padding-bottom: 1.5rem; font-size: 0.8rem; color: var(--muted); }
+  footer .wrap { display: flex; justify-content: center; flex-wrap: wrap; gap: 1rem; text-align: center; }
+
+  @media (max-width: 760px) {
+    .bar nav a:not(.cta) { display: none; }
+    .group-head, .strip { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<header class="bar pad">
+  <a class="logo" href="#top">ZAKK</a>
+  <nav aria-label="Main">
+    <a href="#development">What we do</a>
+    <a href="https://www.imagelance.com" target="_blank" rel="noopener">Imagelance <span aria-hidden="true">↗</span></a>
+    <a href="#company">Company</a>
+    <a class="cta" href="mailto:info@zakk.cz">Contact</a>
+  </nav>
+</header>
+
+<main id="top">
+  
+
+  <section class="section pad has-marquee" id="services">
+    <div class="wrap">
+      <div class="hero-grid">
+      <div class="hero-text">
+      <h1 class="slogan">We build websites and apps, and keep them safe</h1>
+      <p class="intro">ZAKK is a Prague-based software engineering company. We build, secure and maintain Craft CMS and WordPress websites, apps and data integrations for clients where mistakes are costly: medical and pharmacy, lotteries and betting. We also run <a href="#imagelance">Imagelance</a>, our creative-automation platform.</p>
+<p class="intro">From a single CMS site to a competition platform with live data every minute: we design it, build it, run it and keep it patched. We work the same way we run our own products: monitored, documented and ready for an audit.</p>
+      </div>
+      <figure class="hero-art" aria-hidden="true">
+        <svg viewBox="0 0 640 560" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <pattern id="ha-dots" width="16" height="16" patternUnits="userSpaceOnUse">
+              <circle cx="2" cy="2" r="1.3" class="ha-dot"/>
+            </pattern>
+            <pattern id="ha-hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+              <line x1="0" y1="0" x2="0" y2="10" class="ha-line ha-thin"/>
+            </pattern>
+          </defs>
+          <rect x="0" y="0" width="640" height="560" fill="url(#ha-dots)"/>
+
+          <!-- Orbits -->
+          <circle cx="400" cy="250" r="230" class="ha-line ha-dash"/>
+          <circle cx="400" cy="250" r="170" class="ha-line ha-thin"/>
+          <circle cx="400" cy="250" r="110" class="ha-line ha-dash"/>
+
+          <!-- Stacked planes -->
+          <rect x="70" y="150" width="250" height="250" class="ha-g1"/>
+          <rect x="110" y="110" width="250" height="250" fill="url(#ha-hatch)"/>
+          <rect x="110" y="110" width="250" height="250" class="ha-line"/>
+          <rect x="150" y="70" width="250" height="250" class="ha-paper ha-line"/>
+
+          <!-- Solid forms -->
+          <circle cx="400" cy="250" r="70" class="ha-accent"/>
+          <path d="M150 320 A170 170 0 0 1 320 150 L320 320 Z" class="ha-ink"/>
+          <rect x="452" y="402" width="72" height="72" class="ha-accent"/>
+          <rect x="530" y="402" width="72" height="72" class="ha-line"/>
+          <rect x="530" y="480" width="72" height="40" class="ha-g2"/>
+
+          <!-- Lines -->
+          <line x1="30" y1="520" x2="610" y2="30" class="ha-line ha-thin"/>
+          <line x1="30" y1="470" x2="420" y2="470" class="ha-line"/>
+          <circle cx="30" cy="470" r="6" class="ha-ink"/>
+          <circle cx="420" cy="470" r="6" class="ha-paper ha-line"/>
+          <circle cx="560" cy="110" r="14" class="ha-paper ha-line"/>
+          <circle cx="560" cy="110" r="4" class="ha-ink"/>
+        </svg>
+      </figure>
+      </div>
+
+
+      <div class="group" id="development">
+        
+<p class="eyebrow">Development and security</p>
+        <h2>What we do</h2>
+        <div class="cols">
+          
+          <article class="col">
+            <span class="num">01</span>
+            <h3>Marketing web apps and competitions</h3>
+            <p>Consumer competitions and campaign sites that hold up under event-day traffic.</p>
+            <ul>
+              <li>Tips, points, rounds, leaderboards and prize banks</li>
+              <li>Landing, rules and winners pages</li>
+            </ul>
+          </article>
+          <article class="col">
+            <span class="num">02</span>
+            <h3>Security</h3>
+            <p>Not a one-off project: security runs through every release, with a written record of what was done and when.</p>
+            <ul>
+              <li>Security review of existing sites, apps and servers</li>
+              <li>Fixing findings from audits and penetration tests</li>
+              <li>EU hosting with monitoring, on-call and backups</li>
+              <li>Incident response with written reports</li>
+            </ul>
+          </article>
+          <article class="col feature">
+            
+            <h3 class="tw card-title" style="margin-top: 20px;"><span class="visually-hidden">Craft CMS and WordPress care</span><i class="tw-live" aria-hidden="true"><span class="tw-text" data-text="Craft CMS and WordPress care"><span class="tw-typed"></span><span class="tw-cursor"></span><span class="tw-rest">Craft CMS and WordPress care</span></span></i></h3>
+            <div class="split">
+              <p>AI tools make it faster and cheaper to find and exploit known weaknesses in websites. An unpatched CMS or a forgotten plugin is exposed sooner than it used to be. We keep yours current and watched, so a fix lands before someone uses the hole.</p>
+              <ul>
+                <li>Regular core and plugin updates, tested before release</li>
+                <li>Security patches as soon as fixes are published</li>
+                <li>Hardening, access review, removal of unused plugins</li>
+                <li>Monitoring, backups and tested restores</li>
+                <li>Takeover of sites built by others, major version upgrades</li>
+              </ul>
+            </div>
+          </article>
+          <article class="col row-start">
+            <span class="num">04</span>
+            <h3>Data services and integrations</h3>
+            <p>Getting the right data to the right place, on time.</p>
+            <ul>
+              <li>Feed ingestion and transformation</li>
+              <li>Live data APIs updated every minute</li>
+              <li>CRM, CMS and marketing-automation hand-offs</li>
+            </ul>
+          </article>
+          <article class="col">
+            <span class="num">05</span>
+            <h3>Front-end, platform services and docs</h3>
+            <p>Dependable building blocks the next developer can pick up.</p>
+            <ul>
+              <li>HTML5, CSS, JavaScript, GSAP, print PDF and e-mail templates</li>
+              <li>URL shortener, image processing, PDF and video rendering</li>
+              <li>Architecture maps, runbooks, developer docs</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="cta-block">
+          <p class="ask">Have a site or app that needs looking after? <br>
+            Tell us what you run and what worries you about it.
+          </p>
+          <div><a class="btn" href="mailto:info@zakk.cz?subject=Website%20care%20and%20security">Write to us</a></div>
+        </div>
+
+        <h2>Regulated industries</h2>
+        <p class="intro" style="margin:0 0 1.5rem">Mandatory wording, approval chains, data protection and launches that cannot slip. Compliance is part of how we plan, build and release.</p>
+        <div class="industries">
+          <div class="industry lead"><b>Lotteries and betting</b><span>Competition platform for a national lottery and betting operator, with live odds updated every minute through the 2026 Winter Olympics, Ice Hockey World Championship and FIFA World Cup.</span></div>
+          <div class="industry lead"><b>Medical and pharmacy</b><span>Mandatory legal text, strict approval chains and campaigns rolled out across large pharmacy networks.</span></div>
+        </div>
+        <h2>Brands and agencies on a deadline</h2>
+        <p class="intro" style="margin:0 0 1.5rem">Outside regulated fields the pressure is the calendar. A campaign goes live on Monday, a promotion starts at midnight, a site has to survive its busiest weekend. We work for teams whose launch dates do not move.</p>
+        <div class="industries">
+          <div class="industry"><b>Agencies without a development team</b><span>Your design, our build. White-label development, hosting and long-term care, delivered under your name.</span></div>
+          <div class="industry"><b>Automotive and dealer networks</b><span>One brand, many local outlets: shared platforms and campaign sites that dealers can use without breaking the brand.</span></div>
+          <div class="industry"><b>Retail, e-commerce and consumer brands</b><span>Campaign pages, product data feeds and promotions that hold up through seasonal peaks.</span></div>
+          <div class="industry"><b>Companies that inherited a website</b><span>The agency that built it is gone and nobody dares touch it. We audit it, take it over, update it and document it.</span></div>
+        </div>
+
+        <h2 class="il-title" id="imagelance">Our own product Imagelance</h2>
+        <div class="il-block">
+          <div class="il-copy">
+            <img class="il-logo" src="data:image/png;base64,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" alt="Imagelance">
+            <p>The team that keeps your site safe also built Imagelance: product feeds and business data in, finished marketing assets out, in every size and language.</p>
+            <ul>
+              <li><b>Governance:</b> brand and legal approve a template once, and every asset stays on brand.</li>
+              <li><b>Change once, update everywhere:</b> edit the template or feed, every format follows.</li>
+              <li><b>Variations at scale:</b> products, regions, languages and visuals from one design.</li>
+            </ul>
+          </div>
+          <div class="il-cta">
+            <a class="il-btn" href="https://www.imagelance.com" target="_blank" rel="noopener">Discover Imagelance <span aria-hidden="true">↗</span><span class="visually-hidden"> (opens in a new window)</span></a>
+            <p class="il-sub">Not a client yet? Write to <a href="mailto:sales@imagelance.com">sales@imagelance.com</a> and ask for our Imagelance presentation.</p>
+          </div>
+        </div>
+
+        <h2 class="stack-title">Our primary tech stack</h2>
+      </div>
+    </div>
+  </section>
+
+  <div class="marquee" role="region" aria-label="Our primary tech stack: Craft CMS, WordPress, PHP, Laravel, Vue, Nuxt.js, MySQL, Redis">
+    <div class="marquee-track">
+      <ul class="marquee-list"><li class="star" aria-hidden="true"><svg viewBox="0 0 40 40" width="1em" height="1em"><g stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="20" y1="3" x2="20" y2="37"></line><line x1="3" y1="20" x2="37" y2="20"></line><line x1="8" y1="8" x2="32" y2="32"></line><line x1="32" y1="8" x2="8" y2="32"></line></g></svg></li><li>Craft CMS</li><li class="star" aria-hidden="true"><svg viewBox="0 0 40 40" width="1em" height="1em"><g stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="20" y1="3" x2="20" y2="37"></line><line x1="3" y1="20" x2="37" y2="20"></line><line x1="8" y1="8" x2="32" y2="32"></line><line x1="32" y1="8" x2="8" y2="32"></line></g></svg></li><li>WordPress</li><li class="star" aria-hidden="true"><svg viewBox="0 0 40 40" width="1em" height="1em"><g stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="20" y1="3" x2="20" y2="37"></line><line x1="3" y1="20" x2="37" y2="20"></line><line x1="8" y1="8" x2="32" y2="32"></line><line x1="32" y1="8" x2="8" y2="32"></line></g></svg></li><li>PHP</li><li class="star" aria-hidden="true"><svg viewBox="0 0 40 40" width="1em" height="1em"><g stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="20" y1="3" x2="20" y2="37"></line><line x1="3" y1="20" x2="37" y2="20"></line><line x1="8" y1="8" x2="32" y2="32"></line><line x1="32" y1="8" x2="8" y2="32"></line></g></svg></li><li>Laravel</li><li class="star" aria-hidden="true"><svg viewBox="0 0 40 40" width="1em" height="1em"><g stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="20" y1="3" x2="20" y2="37"></line><line x1="3" y1="20" x2="37" y2="20"></line><line x1="8" y1="8" x2="32" y2="32"></line><line x1="32" y1="8" x2="8" y2="32"></line></g></svg></li><li>Vue</li><li class="star" aria-hidden="true"><svg viewBox="0 0 40 40" width="1em" height="1em"><g stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="20" y1="3" x2="20" y2="37"></line><line x1="3" y1="20" x2="37" y2="20"></line><line x1="8" y1="8" x2="32" y2="32"></line><line x1="32" y1="8" x2="8" y2="32"></line></g></svg></li><li>Nuxt.js</li><li class="star" aria-hidden="true"><svg viewBox="0 0 40 40" width="1em" height="1em"><g stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="20" y1="3" x2="20" y2="37"></line><line x1="3" y1="20" x2="37" y2="20"></line><line x1="8" y1="8" x2="32" y2="32"></line><line x1="32" y1="8" x2="8" y2="32"></line></g></svg></li><li>MySQL</li><li class="star" aria-hidden="true"><svg viewBox="0 0 40 40" width="1em" height="1em"><g stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="20" y1="3" x2="20" y2="37"></line><line x1="3" y1="20" x2="37" y2="20"></line><line x1="8" y1="8" x2="32" y2="32"></line><line x1="32" y1="8" x2="8" y2="32"></line></g></svg></li><li>Redis</li></ul>
+      <ul class="marquee-list" aria-hidden="true"><li class="star" aria-hidden="true"><svg viewBox="0 0 40 40" width="1em" height="1em"><g stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="20" y1="3" x2="20" y2="37"></line><line x1="3" y1="20" x2="37" y2="20"></line><line x1="8" y1="8" x2="32" y2="32"></line><line x1="32" y1="8" x2="8" y2="32"></line></g></svg></li><li>Craft CMS</li><li class="star" aria-hidden="true"><svg viewBox="0 0 40 40" width="1em" height="1em"><g stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="20" y1="3" x2="20" y2="37"></line><line x1="3" y1="20" x2="37" y2="20"></line><line x1="8" y1="8" x2="32" y2="32"></line><line x1="32" y1="8" x2="8" y2="32"></line></g></svg></li><li>WordPress</li><li class="star" aria-hidden="true"><svg viewBox="0 0 40 40" width="1em" height="1em"><g stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="20" y1="3" x2="20" y2="37"></line><line x1="3" y1="20" x2="37" y2="20"></line><line x1="8" y1="8" x2="32" y2="32"></line><line x1="32" y1="8" x2="8" y2="32"></line></g></svg></li><li>PHP</li><li class="star" aria-hidden="true"><svg viewBox="0 0 40 40" width="1em" height="1em"><g stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="20" y1="3" x2="20" y2="37"></line><line x1="3" y1="20" x2="37" y2="20"></line><line x1="8" y1="8" x2="32" y2="32"></line><line x1="32" y1="8" x2="8" y2="32"></line></g></svg></li><li>Laravel</li><li class="star" aria-hidden="true"><svg viewBox="0 0 40 40" width="1em" height="1em"><g stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="20" y1="3" x2="20" y2="37"></line><line x1="3" y1="20" x2="37" y2="20"></line><line x1="8" y1="8" x2="32" y2="32"></line><line x1="32" y1="8" x2="8" y2="32"></line></g></svg></li><li>Vue</li><li class="star" aria-hidden="true"><svg viewBox="0 0 40 40" width="1em" height="1em"><g stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="20" y1="3" x2="20" y2="37"></line><line x1="3" y1="20" x2="37" y2="20"></line><line x1="8" y1="8" x2="32" y2="32"></line><line x1="32" y1="8" x2="8" y2="32"></line></g></svg></li><li>Nuxt.js</li><li class="star" aria-hidden="true"><svg viewBox="0 0 40 40" width="1em" height="1em"><g stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="20" y1="3" x2="20" y2="37"></line><line x1="3" y1="20" x2="37" y2="20"></line><line x1="8" y1="8" x2="32" y2="32"></line><line x1="32" y1="8" x2="8" y2="32"></line></g></svg></li><li>MySQL</li><li class="star" aria-hidden="true"><svg viewBox="0 0 40 40" width="1em" height="1em"><g stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="20" y1="3" x2="20" y2="37"></line><line x1="3" y1="20" x2="37" y2="20"></line><line x1="8" y1="8" x2="32" y2="32"></line><line x1="32" y1="8" x2="8" y2="32"></line></g></svg></li><li>Redis</li></ul>
+    </div>
+  </div>
+
+  <section class="section pad" id="company">
+    <div class="wrap">
+      <h2>Company</h2>
+
+      <div class="company-grid">
+        <div>
+          <h3>Registered office</h3>
+          <address>
+            ZAKK s.r.o.<br>
+            Plavecká 405/2<br>
+            128 00 Praha 2 – Nové Město<br>
+            Czechia
+          </address>
+        </div>
+        <div>
+          <h3>Identification</h3>
+          <dl>
+            <dt>Company ID (IČO)</dt><dd>02708728</dd>
+            <dt>VAT number (DIČ)</dt><dd>CZ02708728</dd>
+            <dt>DUNS number</dt><dd>361527188</dd>
+          </dl>
+        </div>
+        <div>
+          <h3>Registration</h3>
+          <dl>
+            <dt>Commercial register</dt><dd>File C 222218, Municipal Court in Prague</dd>
+            <dt>Incorporated</dt><dd>26 February 2014</dd>
+            <dt>Datová schránka</dt><dd>5i4d4hp</dd>
+          </dl>
+        </div>
+        <div>
+          <h3>Contact</h3>
+          <dl>
+            <dt>E-mail</dt><dd><a href="mailto:info@zakk.cz">info@zakk.cz</a></dd>
+            <dt>Web</dt><dd><a href="https://www.zakk.cz" target="_blank" rel="noopener">zakk.cz</a></dd>
+            <dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/company/zakk-sro/" target="_blank" rel="noopener">zakk-sro</a></dd>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="pad">
+  <div class="wrap">
+    <span>© <span id="year">2026</span> ZAKK s.r.o.</span>
+    <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var el = document.querySelector('.tw-text');
+  if (!el) return;
+  var full = el.getAttribute('data-text');
+  var typedEl = el.querySelector('.tw-typed'), restEl = el.querySelector('.tw-rest');
+  var h2 = el.closest('h3') || el.closest('h2');
+  function show(n) { typedEl.textContent = full.slice(0, n); restEl.textContent = full.slice(n); }
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduce || !('IntersectionObserver' in window)) { show(full.length); return; }
+  h2.classList.add('tw-on');
+  var card = el.closest('.col.feature') || h2;
+  var run = 0, typed = false;
+  function type() {
+    var my = ++run, i = 0;
+    typed = true;
+    show(0);
+    setTimeout(function step() {
+      if (my !== run) return;
+      show(++i);
+      if (i < full.length) setTimeout(step, 55 + Math.random() * 65);
+    }, 350);
+  }
+  show(0);
+  /* Types out when the card has scrolled up into the middle of the screen,
+     and is cleared again once it drops back below, so every scroll down replays it. */
+  new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (e.isIntersecting) { if (!typed) type(); }
+      else if (e.boundingClientRect.top > 0) { run++; typed = false; show(0); }
+    });
+  }, { rootMargin: '0px 0px -35% 0px', threshold: 0 }).observe(card);
+})();
+</script>
+
+<script>
+/* Section titles start black and fade to #331ad0 as they scroll up the screen.
+   The top slogan stays blue; black and white titles are left alone. */
+(function () {
+  var heads = Array.prototype.filter.call(
+    document.querySelectorAll('.section h2'),
+    function (h) {
+      return !h.classList.contains('slogan') && !h.classList.contains('il-title') &&
+             !h.classList.contains('stack-title') && !h.closest('.col.feature');
+    }
+  );
+  if (!heads.length) return;
+  var A = [18, 18, 18], B = [51, 26, 208];   /* --ink to #331ad0 */
+  function paint() {
+    var vh = window.innerHeight;
+    heads.forEach(function (h) {
+      var top = h.getBoundingClientRect().top;
+      /* black while in the lower 15% of the screen, fully blue by 55% from the top */
+      var t = (vh * 0.85 - top) / (vh * 0.30);
+      t = Math.max(0, Math.min(1, t));
+      h.style.color = 'rgb(' + A.map(function (a, i) { return Math.round(a + (B[i] - a) * t); }).join(',') + ')';
+    });
+  }
+  var queued = false;
+  function onScroll() {
+    if (queued) return;
+    queued = true;
+    requestAnimationFrame(function () { queued = false; paint(); });
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll);
+  paint();
+})();
+</script>
+
+<script>
+/* Contact box: side by side when the button fits next to both text lines,
+   otherwise everything stacked and centred. */
+(function () {
+  var box = document.querySelector('.cta-block');
+  if (!box) return;
+  var ask = box.querySelector('.ask'), btn = box.querySelector(':scope > div');
+  function layout() {
+    box.classList.remove('stacked');
+    var a = ask.getBoundingClientRect(), b = btn.getBoundingClientRect();
+    var lines = Math.round(a.height / parseFloat(getComputedStyle(ask).lineHeight));
+    /* stacked if the button wrapped below the text, or a text line had to wrap */
+    if (b.top >= a.bottom - 1 || lines > 2) box.classList.add('stacked');
+  }
+  if ('ResizeObserver' in window) new ResizeObserver(layout).observe(box.parentElement);
+  window.addEventListener('resize', layout);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(layout);
+  layout();
+})();
+</script>
+
+
+
+</body></html>
